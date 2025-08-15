@@ -1,0 +1,21 @@
+{
+  "name": "qa-playwright-ts",
+  "version": "1.0.0",
+  "description": "Practica 1",
+  "main": "index.js",
+  "scripts": {
+    "bdd-tests": "cucumber-js",
+    "open-report": "open report/cucumber-report.html"
+  },
+  "author": "Veera",
+  "license": "ISC",
+  "devDependencies": {
+    "ts-node": "^10.9.1",
+    "typescript": "^5.2.2"
+  },
+  "dependencies": {
+    "@cucumber/cucumber": "^9.4.0",
+    "@playwright/test": "^1.37.1",
+    "yaml": "^2.3.2"
+  }
+}
